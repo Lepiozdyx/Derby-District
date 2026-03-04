@@ -4,7 +4,7 @@ import SwiftUI
 struct Derby_DistrictApp: App {
     var body: some Scene {
         WindowGroup {
-            MainTabView()
+            AppContentView()
         }
     }
 }
