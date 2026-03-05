@@ -10,22 +10,9 @@
 		6B0174852F55CADD0089EA4E /* Derby District.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Derby District.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		FADBF1462F58B21E008F14BB /* Exceptions for "Derby District" folder in "Derby District" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				"Derby-District-Info.plist",
-			);
-			target = 6B0174842F55CADD0089EA4E /* Derby District */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6B0174872F55CADD0089EA4E /* Derby District */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				FADBF1462F58B21E008F14BB /* Exceptions for "Derby District" folder in "Derby District" target */,
-			);
 			path = "Derby District";
 			sourceTree = "<group>";
 		};
@@ -283,7 +270,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.derbydistrict.well;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
@@ -324,7 +311,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.derbydistrict.well;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
